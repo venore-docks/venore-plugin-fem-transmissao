@@ -1,4 +1,4 @@
-# @venore/plugin-broadcast
+# @venore/plugin-fem-transmissao
 
 **Broadcast Studio** — gerencia o que aparece nas TVs e telas da instituição: playlists de vídeo, imagem,
 página web e notícias, agenda de eventos, avisos, takeover e transmissão ao vivo. Funciona como um switcher
@@ -43,14 +43,14 @@ exportar/importar pacote (inclusive de uma tela só), rodapé, ticker, gaveta e 
 
 ## Desenvolvimento
 
-Este repositório é a **fonte** do pacote `@venore/plugin-broadcast`. Ele **não é buildado isolado**: build,
+Este repositório é a **fonte** do pacote `@venore/plugin-fem-transmissao`. Ele **não é buildado isolado**: build,
 lint, typecheck e testes rodam a partir do core ([venore-docks](https://github.com/venore-docks/venore-docks)),
 onde o plugin entra como dependência git. As regras de arquitetura, a verificação contra o core e o processo de
 versão estão em [CLAUDE.md](CLAUDE.md). Resumo da verificação, com o core clonado em `../venore-docks`:
 
 ```bash
 cd ../venore-docks
-npm pkg set "dependencies.@venore/plugin-broadcast=file:../venore-plugin-broadcast"   # não commitar
+npm pkg set "dependencies.@venore/plugin-fem-transmissao=file:../venore-plugin-fem-transmissao"   # não commitar
 npm install --no-audit --no-fund --loglevel=error
 npm run gen:registries:strict && npm run typecheck
 npm run test:plugins -- --reporter=dot

@@ -16,7 +16,7 @@ function statusForErrorCode(code: string): number {
 // exporta a instalação inteira (comportamento original).
 export async function GET(request: Request): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const outputIds = new URL(request.url).searchParams.getAll("outputId").filter((id) => id.trim().length > 0);

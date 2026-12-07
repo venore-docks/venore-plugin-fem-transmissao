@@ -11,7 +11,7 @@ import {
   SLIDESHOW_IMAGE_SECONDS_MIN,
 } from "./slideshow";
 
-// Formato do pacote de export/import (telas + playlists + agenda) do Broadcast Studio — mesma
+// Formato do pacote de export/import (telas + playlists + agenda) da Transmissão — mesma
 // ideia de contexts/import-export/contracts/types.ts (IMPORT_EXPORT_FORMAT/_VERSION) e de
 // venore-plugin-academy/shared/course-bundle-manifest.ts (ACADEMY_COURSE_BUNDLE_FORMAT), versão
 // própria porque o shape (telas/playlists/agenda com referências cruzadas entre si) não tem nada

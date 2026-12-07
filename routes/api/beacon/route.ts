@@ -23,7 +23,7 @@ function getClientIp(request: Request): string {
 
 export async function POST(request: Request, { params }: { params: Promise<{ token: string }> }): Promise<Response> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const { token } = await params;

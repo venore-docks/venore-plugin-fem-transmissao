@@ -1,7 +1,10 @@
 {
-  "name": "@venore/plugin-broadcast",
-  "version": "1.13.2",
-  "description": "Broadcast Studio — composição de cenas em camadas com saída para TV (plugin do Venore Docks).",
+  "name": "@venore/plugin-fem-transmissao",
+  "version": "1.14.0",
+  "venore": {
+    "key": "broadcast"
+  },
+  "description": "Transmissão — composição de cenas em camadas com saída para TV (plugin do Venore Docks).",
   "private": true,
   "type": "module",
   "exports": {

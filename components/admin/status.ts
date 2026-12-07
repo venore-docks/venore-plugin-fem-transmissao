@@ -1,4 +1,4 @@
-// Deriva um "semáforo" (tom + texto curto) pra cada recurso do Broadcast Studio a partir de dado
+// Deriva um "semáforo" (tom + texto curto) pra cada recurso da Transmissão a partir de dado
 // já carregado pela página — puro, sem I/O, reaproveitado tanto pelo card individual (outputs/
 // playlists/agenda-section.tsx) quanto pelo resumo agregado da aba (admin-overview-nav.tsx).
 // Pedido explícito: "quero indicações luminosas e coloridas" + "fácil identificar as áreas" — o

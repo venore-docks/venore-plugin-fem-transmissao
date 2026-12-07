@@ -13,8 +13,8 @@ import { BROADCAST_SETTINGS } from "./shared/settings";
 export const broadcastManifest: PluginManifest = {
   manifestVersion: "1.0.0",
   key: "broadcast",
-  name: "Broadcast Studio",
-  version: "1.8.2",
+  name: "Transmissão",
+  version: "1.14.0",
   description:
     "Composição de cenas em camadas (vídeo de playlist + overlays HTML5) com saída para exibição em TV, tipo um switcher OBS simplificado.",
   compatibility: { coreVersion: ">=2.0.0 <3.0.0" },
@@ -42,18 +42,18 @@ export const broadcastManifest: PluginManifest = {
   permissions: [
     { key: "broadcast.manage", label: "Gerenciar playlists, saídas e controle ao vivo" },
     // Escopo estreito de propósito — pra um papel "editor de agenda"/"editor de tela" que só cuida
-    // do que foi explicitamente atribuído a ele, sem acesso ao restante do Broadcast Studio.
+    // do que foi explicitamente atribuído a ele, sem acesso ao restante da Transmissão.
     // Pedido explícito: "adicionar um responsável (role editor pra cima) com acesso e permissão
     // para alterar apenas a agenda atribuída, a mesma coisa para telas". A permission sozinha NÃO
     // basta — só dá acesso de fato às agendas/saídas listadas em
     // set-agenda-editors/set-output-editors (ver shared/scoped-authorization/index.ts); sem
     // nenhuma atribuição, quem só tem esta permission não edita nada. broadcast.manage continua
     // com acesso total, sem precisar de atribuição nenhuma.
-    { key: "broadcast.agenda.manage", label: "Editar agendas atribuídas no Broadcast Studio (sem acesso ao restante)" },
-    { key: "broadcast.outputs.manage", label: "Editar telas atribuídas no Broadcast Studio (sem acesso ao restante)" },
+    { key: "broadcast.agenda.manage", label: "Editar agendas atribuídas na Transmissão (sem acesso ao restante)" },
+    { key: "broadcast.outputs.manage", label: "Editar telas atribuídas na Transmissão (sem acesso ao restante)" },
     // Mesmo racional das duas acima, pra playlist — paridade pedida explicitamente: "Superadmin
     // pode definir quem são os administradores de telas, playlists e agendas".
-    { key: "broadcast.playlists.manage", label: "Editar playlists atribuídas no Broadcast Studio (sem acesso ao restante)" },
+    { key: "broadcast.playlists.manage", label: "Editar playlists atribuídas na Transmissão (sem acesso ao restante)" },
   ],
   settings: Object.values(BROADCAST_SETTINGS).map(({ key, defaultValue }) => ({ key, defaultValue })),
   // Um único link — pedido explícito: "não separe os links na navegação admin". As três
@@ -64,7 +64,7 @@ export const broadcastManifest: PluginManifest = {
   navigation: [
     {
       key: "broadcast.admin",
-      label: "Broadcast Studio",
+      label: "Transmissão",
       href: "/admin/broadcast",
       icon: "video",
       groupKey: "plugins",

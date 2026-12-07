@@ -1,8 +1,16 @@
 # Changelog
 
-Todas as mudanças notáveis do Broadcast Studio (`@venore/plugin-broadcast`), por versão. Formato
-livre — este arquivo é pra alguém entender rápido "o que mudou de X pra Y" sem entrar no `git log`;
-as tags no GitHub continuam sendo a fonte exata de cada release.
+Todas as mudanças notáveis da Transmissão (`@venore/plugin-fem-transmissao`, antes Broadcast Studio /
+`@venore/plugin-broadcast`), por versão. Formato livre — este arquivo é pra alguém entender rápido "o que mudou
+de X pra Y" sem entrar no `git log`; as tags no GitHub continuam sendo a fonte exata de cada release.
+
+## v1.14.0
+
+- **Novo nome: Transmissão.** O pacote passa a ser `@venore/plugin-fem-transmissao` (repositório
+  `venore-docks/venore-plugin-fem-transmissao`) e o nome visível no admin vira "Transmissão". A key continua
+  `broadcast` (`"venore": { "key": "broadcast" }` no `package.json`): URLs (`/admin/broadcast`,
+  `/ext/broadcast/out/:token`), permissões, schema e dados existentes não mudam.
+- `manifest.version` alinhado ao `package.json` (estava em 1.8.2).
 
 ## v1.13.2
 

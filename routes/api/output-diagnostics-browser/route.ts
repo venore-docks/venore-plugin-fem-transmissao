@@ -15,7 +15,7 @@ const RATE_LIMIT_WINDOW_MS = 10_000;
 // pra telemetria; só um plugin desabilitado vira 404, igual às outras rotas.
 export async function POST(request: Request, { params }: { params: Promise<{ token: string }> }): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const { token } = await params;

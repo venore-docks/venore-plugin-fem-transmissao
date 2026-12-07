@@ -9,7 +9,7 @@ import { isPluginActive } from "@venore/plugin-sdk";
 // da TV já está acessando pela origem certa.
 export async function GET(request: Request, { params }: { params: Promise<{ token: string }> }): Promise<Response> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const { token } = await params;

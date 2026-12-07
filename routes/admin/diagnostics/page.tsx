@@ -209,13 +209,13 @@ function DiagEventsList({ events }: { events: BroadcastDiagEventRecord[] }) {
 export default async function BroadcastDiagnosticsPage() {
   const gate = await getPluginAdminPageData("broadcast");
   if (!gate.granted) {
-    return <AdminAccessDenied message="Você não tem permissão para ver o Broadcast Studio." />;
+    return <AdminAccessDenied message="Você não tem permissão para ver a Transmissão." />;
   }
 
   const hasFullAccess = gate.actor.isSuperadmin || gate.actor.permissions.includes("broadcast.manage");
   const hasOutputsAccess = hasFullAccess || gate.actor.permissions.includes("broadcast.outputs.manage");
   if (!hasOutputsAccess) {
-    return <AdminAccessDenied message="Você não tem permissão para ver o diagnóstico do Broadcast Studio." />;
+    return <AdminAccessDenied message="Você não tem permissão para ver o diagnóstico da Transmissão." />;
   }
 
   const [outputsResult, diagnosticsResult, eventsResult, agentKey] = await Promise.all([

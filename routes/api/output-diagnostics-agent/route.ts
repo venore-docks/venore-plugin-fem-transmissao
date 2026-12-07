@@ -16,7 +16,7 @@ const RATE_LIMIT_WINDOW_MS = 10_000;
 // prova que quem manda o dado é um agent autorizado.
 export async function POST(request: Request, { params }: { params: Promise<{ token: string }> }): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const { token } = await params;

@@ -106,7 +106,7 @@ export type BroadcastOutputToggleState = { error: string | null; output: Broadca
 export type SetOutputPlaylistState = { error: string | null; playlistId: string | null };
 
 const returnTo = "/admin/broadcast";
-const PLUGIN_DISABLED_ERROR = "O plugin Broadcast Studio está desabilitado.";
+const PLUGIN_DISABLED_ERROR = "O plugin Transmissão está desabilitado.";
 
 function requireString(formData: FormData, field: string): string {
   return String(formData.get(field) ?? "").trim();

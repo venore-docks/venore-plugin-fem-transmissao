@@ -21,7 +21,7 @@ import { isPluginActive } from "@venore/plugin-sdk";
 // serve pra um deploy exposto à internet.
 export async function GET(request: Request, { params }: { params: Promise<{ itemId: string }> }): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   // Fonte "server" da tela de diagnóstico (Fase 13) — contadores de stream em memória, nunca em

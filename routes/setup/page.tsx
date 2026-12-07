@@ -12,7 +12,7 @@ export default async function BroadcastSetupPage() {
   return (
     <main className="mx-auto max-w-2xl space-y-6 p-8 text-sm leading-relaxed text-foreground">
       <header className="space-y-1">
-        <h1 className="text-xl font-semibold">Como ligar uma TV no Broadcast Studio</h1>
+        <h1 className="text-xl font-semibold">Como ligar uma TV na Transmissão</h1>
         <p className="text-muted-foreground">Passo a passo pra configurar uma televisão nova. Imprima e deixe perto do equipamento.</p>
       </header>
 

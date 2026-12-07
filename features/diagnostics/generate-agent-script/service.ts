@@ -10,7 +10,7 @@ import type { GenerateAgentScriptCommand, GenerateAgentScriptResult } from "./ty
 // é um artefato pra rodar num PC de TV) — resolvido por caminho relativo ao próprio arquivo
 // (import.meta.url), não por um import de módulo (TS/webpack não sabe carregar .ps1 como código).
 // Continua funcionando tanto rodando a partir do source quanto de dentro de node_modules/@venore/
-// plugin-broadcast/ (git dependency instala o repositório inteiro, o arquivo existe fisicamente
+// plugin-fem-transmissao/ (git dependency instala o repositório inteiro, o arquivo existe fisicamente
 // nos dois casos).
 const TEMPLATE_PATH = path.join(path.dirname(fileURLToPath(import.meta.url)), "../../../scripts/broadcast-diag-agent.ps1");
 

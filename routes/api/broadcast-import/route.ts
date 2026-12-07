@@ -12,7 +12,7 @@ function statusForErrorCode(code: string): number {
 // academy: um .zip com mídia embutida passa fácil do limite de body de Server Action.
 export async function POST(request: Request): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const formData = await request.formData();

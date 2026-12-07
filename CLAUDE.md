@@ -1,7 +1,7 @@
-# @venore/plugin-broadcast — instruções para o Claude
+# @venore/plugin-fem-transmissao — instruções para o Claude
 
 Plugin do [Venore Docks](https://github.com/venore-docks/venore-docks), instalado no core como dependência git
-(`@venore/plugin-broadcast`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
+(`@venore/plugin-fem-transmissao`). Este repo não roda sozinho: build, lint, typecheck e testes rodam **a partir do core**.
 
 ## Regras de arquitetura
 
@@ -21,10 +21,10 @@ Com o core clonado em `../venore-docks`:
 
 ```bash
 cd ../venore-docks
-npm pkg set "dependencies.@venore/plugin-broadcast=file:../venore-plugin-broadcast"   # não commitar
+npm pkg set "dependencies.@venore/plugin-fem-transmissao=file:../venore-plugin-fem-transmissao"   # não commitar
 npm install --no-audit --no-fund --loglevel=error
 npm run gen:registries:strict && npm run typecheck
-npm run test:plugins -- --reporter=dot   # roda ../venore-plugin-broadcast/**/*.test.ts quando o clone existe
+npm run test:plugins -- --reporter=dot   # roda ../venore-plugin-fem-transmissao/**/*.test.ts quando o clone existe
 git checkout package.json package-lock.json                                   # desfaz o file:
 ```
 

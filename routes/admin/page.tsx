@@ -75,7 +75,7 @@ import { OfflineOutputsWatcher } from "../../components/admin/offline-outputs-wa
 export default async function BroadcastAdminPage() {
   const gate = await getPluginAdminPageData("broadcast");
   if (!gate.granted) {
-    return <AdminAccessDenied message="Você não tem permissão para ver o Broadcast Studio." />;
+    return <AdminAccessDenied message="Você não tem permissão para ver a Transmissão." />;
   }
 
   const hasFullAccess = gate.actor.isSuperadmin || gate.actor.permissions.includes("broadcast.manage");
@@ -357,7 +357,7 @@ export default async function BroadcastAdminPage() {
       key: "dashboard",
       label: "Dashboard",
       icon: <LayoutDashboard aria-hidden="true" />,
-      description: "Resumo do Broadcast Studio e o aviso rápido que aparece em todas as telas.",
+      description: "Resumo da Transmissão e o aviso rápido que aparece em todas as telas.",
       view: (
         <DashboardSection
           outputsCount={outputs.length}
@@ -458,7 +458,7 @@ export default async function BroadcastAdminPage() {
   return (
     <div className="space-y-6">
       <AdminPageHeader
-        title="Broadcast Studio"
+        title="Transmissão"
         description={
           hasFullAccess
             ? "Monte playlists de vídeo/imagem/site/notícias, gerencie a agenda e gere a URL que abre na TV — o layout da tela é fixo e cuidado automaticamente."

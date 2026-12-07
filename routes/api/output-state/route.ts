@@ -17,7 +17,7 @@ const RATE_LIMIT_WINDOW_MS = 10_000;
 // ordem: qualquer evento só significa "vá buscar o estado atual de novo").
 export async function GET(_request: Request, { params }: { params: Promise<{ token: string }> }): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const { token } = await params;

@@ -18,7 +18,7 @@ import { SAVE_UPLOADED_VIDEO_MESSAGE, removeStoredVideo, saveUploadedVideo } fro
 // (fs/stream disponíveis) e route handlers do App Router não têm teto de corpo embutido.
 export async function POST(request: Request): Promise<NextResponse> {
   if (!(await isPluginActive("broadcast"))) {
-    return NextResponse.json({ error: "O plugin Broadcast Studio está desabilitado." }, { status: 404 });
+    return NextResponse.json({ error: "O plugin Transmissão está desabilitado." }, { status: 404 });
   }
 
   const url = new URL(request.url);
