@@ -4,6 +4,11 @@ Todas as mudanças notáveis da Transmissão (`@venore/plugin-fem-transmissao`, 
 `@venore/plugin-broadcast`), por versão. Formato livre — este arquivo é pra alguém entender rápido "o que mudou
 de X pra Y" sem entrar no `git log`; as tags no GitHub continuam sendo a fonte exata de cada release.
 
+## v1.14.1
+
+- Testes de `resolveWithinRoot` passam no Linux e no Windows (a raiz de teste era um caminho `C:`, relativo fora do
+  Windows). Sem mudança no plugin em si.
+
 ## v1.14.0
 
 - **Novo nome: Transmissão.** O pacote passa a ser `@venore/plugin-fem-transmissao` (repositório

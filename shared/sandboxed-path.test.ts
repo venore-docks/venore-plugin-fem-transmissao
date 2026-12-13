@@ -3,7 +3,8 @@ import { describe, expect, it } from "vitest";
 import { normalizeImageSubfolder, resolveWithinRoot, toStoredRelativePath } from "./sandboxed-path";
 
 describe("resolveWithinRoot", () => {
-  const root = path.join("C:", "media", "broadcast");
+  // path.resolve da um caminho absoluto de verdade no Linux e no Windows.
+  const root = path.resolve("/media/broadcast");
 
   it("resolves a plain relative path inside the root", () => {
     expect(resolveWithinRoot(root, "clips/intro.mp4")).toBe(path.join(root, "clips", "intro.mp4"));
@@ -22,18 +23,18 @@ describe("resolveWithinRoot", () => {
   });
 
   it("rejects an absolute path pointing outside the root", () => {
-    expect(resolveWithinRoot(root, path.join("C:", "other", "data.mp4"))).toBeNull();
+    expect(resolveWithinRoot(root, path.resolve("/other/data.mp4"))).toBeNull();
   });
 
   it("does not treat a sibling directory with a shared prefix as inside the root", () => {
-    const siblingRoot = path.join("C:", "media", "broadcast-other");
+    const siblingRoot = path.resolve("/media/broadcast-other");
     expect(resolveWithinRoot(root, path.relative(root, siblingRoot))).toBeNull();
   });
 });
 
 describe("toStoredRelativePath", () => {
   it("normalizes the OS separator to forward slashes", () => {
-    const root = path.join("C:", "media", "broadcast");
+    const root = path.resolve("/media/broadcast");
     const absolute = path.join(root, "clips", "intro.mp4");
     expect(toStoredRelativePath(root, absolute)).toBe("clips/intro.mp4");
   });
